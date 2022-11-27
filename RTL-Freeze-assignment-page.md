@@ -4,25 +4,24 @@ This page also walks through the process of running the test benches and shows t
 
 For the block diagrams, I am including the initial block diagram image I turned in for the project proposal and showing the final RTL view for the whole vending machine. I am also including the rtl view of each of the individual models after synthesis.
 
-    original block diagram
-    <img width="315" alt="originalblockdiagram" src="https://user-images.githubusercontent.com/116219580/204164935-b8fc5ec9-eafc-44c6-a0c3-d342494e1680.PNG">
+original block diagram
+<img width="315" alt="originalblockdiagram" src="https://user-images.githubusercontent.com/116219580/204164935-b8fc5ec9-eafc-44c6-a0c3-d342494e1680.PNG">
 
-    vending machine block diagram from rtl viewer after design
-    [vending machine rtl view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099416/vending.machine.rtl.view.pdf)
+vending machine block diagram from rtl viewer after design
+[vending machine rtl view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099416/vending.machine.rtl.view.pdf)
+input_reg block diagram:
+[input_reg_ netlist view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099423/input_reg_.netlist.view.pdf)
 
-    input_reg block diagram:
-    [input_reg_ netlist view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099423/input_reg_.netlist.view.pdf)
+coin_summer block diagram:
+[coin_summer_netlist_view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099424/coin_summer_netlist_view.pdf)
 
-    coin_summer block diagram:
-    [coin_summer_netlist_view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099424/coin_summer_netlist_view.pdf)
+coin_dispenser block diagram:
+[coin_dispenser_rtl_viewer.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099425/coin_dispenser_rtl_viewer.pdf)
 
-    coin_dispenser block diagram:
-    [coin_dispenser_rtl_viewer.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099425/coin_dispenser_rtl_viewer.pdf)
+amount_to_return block diagram:
+[amount_to_return_netlist.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099426/amount_to_return_netlist.pdf)
 
-    amount_to_return block diagram:
-    [amount_to_return_netlist.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099426/amount_to_return_netlist.pdf)
-
-For the testbenches and test vectors necessary to run them I am including a list of the necessary files for each individual module (unit tests) and for the vending machine as a whole (integrative tests) followed by a brief set of instructions showing how to run the testbenches.
+For the test benches and test vectors necessary to run them, I am including a list of the necessary files for each individual module (unit tests) and for the vending machine as a whole (integrative tests) followed by a brief set of instructions showing how to run the testbenches.
     Vending Machine:
     requires: vending_machine.v, tb_vending_machine.v, and vending_machine_testVectors.txt
     
