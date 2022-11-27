@@ -15,6 +15,9 @@ input_reg block diagram:
 coin_summer block diagram:
 [coin_summer_netlist_view.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099424/coin_summer_netlist_view.pdf)
 
+
+The RTL generated file is named vending_machine_mapped.v and the .sdc and report files are included in the code files. 
+
 coin_dispenser block diagram:
 [coin_dispenser_rtl_viewer.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099425/coin_dispenser_rtl_viewer.pdf)
 
