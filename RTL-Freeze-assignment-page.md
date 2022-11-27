@@ -1,1 +1,1 @@
-Welcome to the ECE-6710-Vending-Machine wiki!
+This page contains the block diagrams and files required by the Project Milestone RTL Freeze assignment. 
