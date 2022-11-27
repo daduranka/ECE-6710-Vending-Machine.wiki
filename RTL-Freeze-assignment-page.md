@@ -22,7 +22,8 @@ amount_to_return block diagram:
 [amount_to_return_netlist.pdf](https://github.com/daduranka/ECE-6710-Vending-Machine/files/10099426/amount_to_return_netlist.pdf)
 
 For the test benches and test vectors necessary to run them, I am including a list of the necessary files for each individual module (unit tests) and for the vending machine as a whole (integrative tests) followed by a brief set of instructions showing how to run the testbenches.
-    Vending Machine:
+    
+    vending machine:
     requires: vending_machine.v, tb_vending_machine.v, and vending_machine_testVectors.txt
     
     input_reg:
